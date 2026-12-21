@@ -2,7 +2,7 @@
 
 > Open-source Model Context Protocol servers, grouped by what they give an AI client access to.
 
-![Entries](https://img.shields.io/badge/entries-31-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-32-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Servers that implement the Model Context Protocol, have a public source repository under an open-source licence and had a commit in the last 18 months. Reference servers, servers published by the vendor of the service and community servers are all accepted. Not included: closed-source or source-available servers, hosted endpoints without public source, archived repositories, MCP clients, SDKs and frameworks. A repository appears once, so a monorepo is one entry.
 
@@ -21,6 +21,7 @@ Servers that implement the Model Context Protocol, have a public source reposito
 
 Source hosting, issue tracking, CI and library documentation.
 
+- [AxiVault Security MCP](https://katalog.nks-hub.cz/en/entries/axivault-security-mcp) - MCP server that disassembles EVM bytecode, scans MCP tool lists for poisoning, checks package versions in OSV and EPSS and inspects x402 payment challenges. · [web](https://x402.0xyyf.com/docs) · [repo](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit) ![stars](https://img.shields.io/github/stars/95xp4qk8y5-code/axivault-mcp-toolkit?style=flat)
 - [Azure DevOps MCP Server](https://katalog.nks-hub.cz/en/entries/azure-devops-mcp-server) - Lets AI agents work with Azure DevOps projects: repositories, work items, builds, test plans and wikis. · [repo](https://github.com/microsoft/azure-devops-mcp) ![stars](https://img.shields.io/github/stars/microsoft/azure-devops-mcp?style=flat)
 - [ClickHouse Loom](https://katalog.nks-hub.cz/en/entries/clickhouse-loom) - Self-hosted memory server for coding agents over MCP that links saved lessons to indexed code and flags them when that code changes. · [web](https://loom.clickhouse.com) · [repo](https://github.com/ClickHouse/loom) ![stars](https://img.shields.io/github/stars/ClickHouse/loom?style=flat)
 - [Context7](https://katalog.nks-hub.cz/en/entries/context7) - Fetches current, version-specific library documentation and code examples so coding assistants do not rely on outdated training data. · [web](https://context7.com) · [repo](https://github.com/upstash/context7) ![stars](https://img.shields.io/github/stars/upstash/context7?style=flat)
