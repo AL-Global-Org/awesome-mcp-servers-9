@@ -1,0 +1,20 @@
+{
+  "name": "MartLLM",
+  "url": "https://martllm.com/",
+  "repository": "https://github.com/AL-Global-Org/martllm",
+  "description": "MCP server that prices a generation call on a market of hosted model sellers and runs it under a spend ceiling.",
+  "kind": "mcp_server",
+  "section": "business-content",
+  "tags": [
+    "video",
+    "audio",
+    "payments",
+    "typescript"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "web"
+  ],
+  "mcpEndpoint": "https://api.martllm.com/mcp/connect",
+  "mcpRelation": "official"
+}
